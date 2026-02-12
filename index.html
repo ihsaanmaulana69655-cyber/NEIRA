@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek Terbaru Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENU TOGGLE -->
+<div class="menu-toggle" onclick="handleMenuToggle()">
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar hidden">
+    <div class="profile">
+        <img src="assets/FAI_4.jpeg" alt="profile">
+    </div>
+
+    <ul>
+        <li><a href="#home" onclick="showSection('home')">Home</a></li>
+        <li><a href="#about" onclick="showSection('about')">About</a></li>
+        <li><a href="#photos" onclick="showSection('photos')">Photos</a></li>
+        <li><a href="#contacts" onclick="showSection('contacts')">Contacts</a></li>
+    </ul>
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" onclick="toggleSidebar()"></div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- HEADER -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h3>Halo, Teman Teman</h3>
+                <h2>Saya Ahmad Rifai_2404411341</h2>
+                <p>Selamat datang di portofolio web saya. Saya adalah seorang web developer yang memiliki minat dalam bidang desain dan pengembangan website. Saya fokus membuat tampilan yang modern, responsif, dan mudah digunakan sehingga dapat memberikan pengalaman terbaik bagi setiap pengguna.</p>
+                <br>
+                <p>Saya memiliki kemampuan dalam menggunakan HTML, CSS, dan JavaScript untuk membangun website yang terstruktur dan menarik secara visual. Setiap proyek yang saya kerjakan selalu mengutamakan kerapihan kode, kecepatan akses, serta desain yang sesuai dengan kebutuhan. Melalui portofolio ini, saya menampilkan hasil karya sebagai bukti proses belajar, kreativitas, dan komitmen dalam mengembangkan kemampuan di dunia teknologi web.</p>
+            </div>
+
+
+
+            <div class="hero-img">
+                <div class="glow-circle">
+                    <img src="assets/FAI_1.jpeg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>About</h2>
+        <br>
+        <p>Saat ini, saya sedang fokus mengembangkan kemampuan di bidang web development dengan mempelajari dan memperdalam HTML, CSS, serta JavaScript. Saya terus berlatih membuat berbagai proyek website untuk meningkatkan pemahaman tentang desain yang responsif, struktur kode yang rapi, dan pengalaman pengguna yang baik.</p>
+        <br>
+        <p>Selain itu, saya aktif mengikuti perkembangan teknologi terbaru agar dapat menyesuaikan diri dengan kebutuhan industri digital yang terus berkembang. Bagi saya, proses belajar adalah hal yang berkelanjutan, sehingga setiap proyek yang saya kerjakan menjadi langkah untuk berkembang dan menghasilkan karya yang lebih baik dari sebelumnya.</p>
+        <br>
+    </section>
+
+    <!-- PHOTOS SECTION -->
+    <section id="photos" class="projects">
+        <h2>Photos</h2>
+         <div class="photos">
+            <img src="assets/FAI_2.jpeg" alt="Photo 1">
+            <img src="assets/FAI_3.jpeg" alt="Photo 2">
+            <img src="assets/FAI_5.jpeg" alt="Photo 3">
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+            <p><strong>Name:</strong> Ahmad Rifai</p>
+            <p><strong>Email:</strong> <a href="mailto:ahmad.rifai@email.com">ahmad.rifai@email.com</a></p>
+            <p><strong>Phone:</strong> +62 123-456-789</p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
